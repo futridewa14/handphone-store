@@ -1,0 +1,104 @@
+$primary-color: #0d6efd;
+$bg-hero: #f8f9fa;
+
+body {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+.hero-section {
+  background: $bg-hero;
+  padding-top: 80px;
+
+  h1 {
+    color: $primary-color;
+  }
+}
+
+  img {
+    height: 200px;
+    object-fit: contain;
+    padding: 15px;
+  }
+
+.gallery-img {
+  width: 100%;
+  height: 100px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+#contact {
+  background-color: #f5f6fa;
+  border-radius: 12px;
+  padding: 60px 40px;
+}
+
+#contact h2 {
+  font-weight: 700;
+  color: #1f2937;
+}
+
+#contact .form-control {
+  border-radius: 8px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  box-shadow: none;
+}
+
+#contact .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.1rem rgba(13, 110, 253, 0.2);
+}
+
+#contact .btn-primary {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+#contact iframe {
+  border-radius: 12px;
+  min-height: 320px;
+}
+
+#contact .bi {
+  font-size: 28px;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+#contact .row.text-center p {
+  font-size: 14px;
+  margin-top: 5px;
+  color: #374151;
+}
+
+#contact .col-md-3:hover .bi {
+  transform: scale(1.2);
+  transition: 0.3s;
+}
+
+  .price {
+    font-weight: bold;
+    color: $primary-color;
+  }
+
+.product-card {
+  border-radius: 12px;
+  transition: transform .3s ease, box-shadow .3s ease;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 20px rgba(0,0,0,.15);
+  }
+}
+
+@media (max-width: 768px) {
+  .map-card {
+    min-height: 320px;
+  }
+}
